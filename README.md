@@ -14,7 +14,7 @@ A native macOS system monitor for the menu bar, desktop and dashboard.
 
 **0.3.1 Preview** · macOS 26+ · Apple silicon · English
 
-[[Download DMG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.1-arm64.dmg)] · [[Download PKG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.1-arm64.pkg)] · [[SHA-256](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/SHA256SUMS.txt)] 
+[[Download DMG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.dmg)] · [[Download PKG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.pkg)] · [[SHA-256](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/SHA256SUMS.txt)] 
 </div>
 
 > [!IMPORTANT]
@@ -56,13 +56,13 @@ Choose **one** installer. Both include the same app and WidgetKit extension. On 
 
 ### Option 1 · Disk image
 
-1. [[Download DMG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.1-arm64.dmg)] 
+1. [[Download DMG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.dmg)] 
 2. Open the image and drag **FlyMonitor** to **Applications**.
 3. Eject the image and launch **FlyMonitor** from Applications.
 
 ### Option 2 · Guided installer
 
-1. [[Download PKG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.1-arm64.pkg)] 
+1. [[Download PKG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.pkg)] 
 2. Open it and follow macOS Installer. It installs the app in `/Applications/FlyMonitor.app` and may request administrator approval.
 3. Open FlyMonitor from Applications. No restart is required.
 
