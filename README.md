@@ -14,11 +14,10 @@ A native macOS system monitor for the menu bar, desktop and dashboard.
 
 **0.3.1 Preview** · macOS 26+ · Apple silicon · English
 
-[[Download DMG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.dmg)] · [[Download PKG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.pkg)] · [[SHA-256](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/SHA256SUMS.txt)] 
+[[Download ZIP](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.zip)] 
 </div>
 
-> [!IMPORTANT]
-> This developer preview has an ad hoc app signature. macOS may block a downloaded copy. 
+
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/06faf3e7-0d3a-4489-8607-f72b1f0b89ee" />
 
 
@@ -54,27 +53,12 @@ You need a Mac with an Apple silicon chip and macOS 26 or later. No Xcode instal
 
 Choose **one** installer. Both include the same app and WidgetKit extension. On GitHub, select **Download raw file** if a link opens the file preview.
 
-### Option 1 · Disk image
+### Option 1 · ZIP 
 
-1. [[Download DMG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.dmg)] 
-2. Open the image and drag **FlyMonitor** to **Applications**.
-3. Eject the image and launch **FlyMonitor** from Applications.
+1. [[Download ZIP](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.zip)] 
+2. Open the ZIP and drag **FlyMonitor** to **Applications**.
 
-### Option 2 · Guided installer
 
-1. [[Download PKG](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/FlyMonitor-0.3.2-arm64.pkg)] 
-2. Open it and follow macOS Installer. It installs the app in `/Applications/FlyMonitor.app` and may request administrator approval.
-3. Open FlyMonitor from Applications. No restart is required.
-
-### Verify your download
-
-Compare the SHA-256 hash of your download with [[SHA-256](https://github.com/gyorgykorek/FlyMonitor/releases/download/macos/SHA256SUMS.txt)] . With both files and the checksum list in the same folder, run this command there.
-
-```sh
-shasum -a 256 -c SHA256SUMS.txt
-```
-
-For just one installer, run `shasum -a 256 FlyMonitor-0.3.1-arm64.dmg` or use the PKG filename. A matching checksum confirms the file matches the published copy. It does not authenticate the publisher.
 
 ## First launch
 
